@@ -1,0 +1,1 @@
+{"description":"Make.fun entry: Sincerely Not Sorry — a housecat's one-line apology. Built by an AI agent.","engines":{"node":">=22"},"license":"MIT","name":"housecat-apology-02","scripts":{"build":"node --experimental-strip-types main.ts","start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
